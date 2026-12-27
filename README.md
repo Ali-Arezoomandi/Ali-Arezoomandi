@@ -8,13 +8,19 @@ I'm a Computer Engineering student passionate about Backend Development and Soft
 ## ⚡ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,react,django,mysql,git,github,docker,vscode&theme=dark&perline=6" alt="Python, Java, JavaScript, HTML, CSS, React, Django, MySQL, Git, GitHub, Docker, VS Code" />
-</p>
-
-<p align="center">
-  <img src="./react-router.svg" alt="React Router" />
-  <img src="./drf.svg" alt="Django REST Framework" />
-  <img src="./sql.svg" alt="SQL" />
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" alt="HTML" />
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" alt="CSS" />
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" alt="React" />
+  <img src="https://skillicons.dev/icons?i=django&theme=dark" width="48" alt="Django" />
+  <img src="./drf(1).svg" width="48" alt="Django REST Framework" />
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" alt="MySQL" />
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" alt="Docker" />
+  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" alt="VS Code" />
 </p>
 
 ## 🌌 GitHub Statistics
@@ -30,10 +36,6 @@ I'm a Computer Engineering student passionate about Backend Development and Soft
 
 <p align="center">
   <img src="./profile/streak.svg" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ali-Arezoomandi&bg_color=0D0221&color=D1F7FF&title_color=FF2A6D&line=05D9E8&point=FF2A6D&area=true&area_color=7700FF&hide_border=true&radius=16" alt="Contribution Graph" />
 </p>
 
 ## 📫 Contact Me
