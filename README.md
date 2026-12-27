@@ -5,50 +5,35 @@
 I'm a Computer Engineering student passionate about Backend Development and Software Engineering.
 
 
-## 💻 Tech Stack
+## ⚡ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![DRF](https://img.shields.io/badge/DRF-A30000?style=for-the-badge&logo=django&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=database&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,js,html,css,react,django,mysql,git,github,docker,vscode&theme=dark&perline=6" alt="Python, Java, JavaScript, HTML, CSS, React, Django, MySQL, Git, GitHub, Docker, VS Code" />
+</p>
 
-## 📊 GitHub Statistics
+<p align="center">
+  <img src="./react-router.svg" alt="React Router" />
+  <img src="./drf.svg" alt="Django REST Framework" />
+  <img src="./sql.svg" alt="SQL" />
+</p>
+
+## 🌌 GitHub Statistics
 
 <p align="center">
   <a href="https://github.com/Ali-Arezoomandi">
-    <img
-      src="https://github-stats-extended.vercel.app/api?username=ali-arezoomandi&show_icons=true&theme=tokyonight&hide=stars,issues&show=prs_merged,prs_merged_percentage&count_private=true&hide_border=true&rank_icon=github"
-      alt="GitHub Stats"
-      width="42%"
-    />
-  </a><a href="https://github.com/Ali-Arezoomandi">
-    <img
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=ali-arezoomandi&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-      alt="Most Used Languages"
-      width="29%"
-    />
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=ali-arezoomandi&show_icons=true&hide=stars,issues&show=prs_merged,prs_merged_percentage&count_private=true&rank_icon=github&bg_color=45,0D0221,1A0B3B&title_color=FF2A6D&icon_color=05D9E8&text_color=D1F7FF&ring_color=FF2A6D&hide_border=true&border_radius=16" alt="GitHub Stats" />
+  </a>
+  <a href="https://github.com/Ali-Arezoomandi">
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ali-arezoomandi&layout=compact&langs_count=8&bg_color=45,1A0B3B,0D0221&title_color=05D9E8&text_color=D1F7FF&hide_border=true&border_radius=16" alt="Most Used Languages" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ali-Arezoomandi">
-    <img
-      src="https://streak-stats.demolab.com/?user=ali-arezoomandi&theme=tokyonight&hide_border=true"
-      alt="GitHub Streak"
-      width="50%"
-    />
-  </a>
+  <img src="https://streak-stats.demolab.com?user=Ali-Arezoomandi&background=45,0D0221,1A0B3B&ring=FF2A6D&fire=FFB800&currStreakNum=FFFFFF&sideNums=05D9E8&currStreakLabel=FF2A6D&sideLabels=D1F7FF&dates=7B7FA8&stroke=05D9E8&hide_border=true&border_radius=16" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Ali-Arezoomandi&bg_color=0D0221&color=D1F7FF&title_color=FF2A6D&line=05D9E8&point=FF2A6D&area=true&area_color=7700FF&hide_border=true&radius=16" alt="Contribution Graph" />
 </p>
 
 ## 📫 Contact Me
