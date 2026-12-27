@@ -29,7 +29,7 @@ I'm a Computer Engineering student passionate about Backend Development and Soft
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ali-Arezoomandi&background=45,0D0221,1A0B3B&ring=FF2A6D&fire=FFB800&currStreakNum=FFFFFF&sideNums=05D9E8&currStreakLabel=FF2A6D&sideLabels=D1F7FF&dates=7B7FA8&stroke=05D9E8&hide_border=true&border_radius=16" alt="GitHub Streak" />
+  <img src="./profile/streak.svg" alt="GitHub Streak" />
 </p>
 
 <p align="center">
