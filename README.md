@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Ali Arezoomandi
+# Hi there, I'm Ali Arezoomandi
 
 ### Backend Developer | Django Enthusiast | Computer Engineering Student
 
